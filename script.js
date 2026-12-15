@@ -24,7 +24,7 @@ function calculateAverage(studentList) {
     for (let i = 0; i < studentList.length; i++) {
         total = total + studentList[i].score;
     }
-    return total / studentList.length;
+    return total / studentList.length; 
 }
 
 // 4. Function that displays the details of one particular student
